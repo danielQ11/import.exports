@@ -1,0 +1,58 @@
+import type { Product } from "../dto/Products";
+
+export const PRODUCTS: Product[] = [
+  {
+    id: "p-001",
+    name: "Spider-Man",
+    brand: "Funko Pop",
+    quantity: 10,
+    price: { amount: 29.99, currency: "USD" },
+    isActive: true,
+    image: "https://www.mandragorastore.com/wp-content/uploads/2019/07/Funko-Pop-Spider-Man222-caja.jpg",
+  },
+  {
+    id: "p-002",
+    name: "Michael jackson",
+    brand: "Funko Pop",
+    quantity: 20,
+    price: { amount: 34.99, currency: "USD" },
+    isActive: true,
+    image: "https://boomshock.co/cdn/shop/files/Funko_Pop_Michael_Jackson_359_1.png?v=1725059197",
+  },
+  {
+    id: "p-003",
+    name: "Darth Vader",
+    brand: "Funko Pop",
+    quantity: 15,
+    price: { amount: 39.99, currency: "USD" },
+    isActive: true,
+    image: "https://m.media-amazon.com/images/I/51IQrNQGaoL._AC_SL1000_.jpg",
+  },
+  {
+    id: "p-004",
+    name: "goku",
+    brand: "Funko Pop",
+    quantity: 18,
+    price: { amount: 32.99, currency: "USD" },
+    isActive: false,
+    image: "https://toysmart.co/cdn/shop/products/50340a_DragonBall_GokuSS2_POP_GLAM-1-IE-HiRes_1080x.jpg?v=1633717462",
+  },
+  {
+    id: "p-005",
+    name: "Pikachu",
+    brand: "Funko Pop",
+    quantity: 12,
+    price: { amount: 29.99, currency: "USD" },
+    isActive: true,
+    image: "https://m.media-amazon.com/images/I/712FRPi-TNL.jpg",
+  },
+  {
+    id: "p-006",
+    name: "Rick Sanchez",
+    brand: "Funko Pop",
+    quantity: 8,
+    price: { amount: 33.99, currency: "USD" },
+    isActive: true,
+    image: "https://cdnx.jumpseller.com/nighty-night/image/21260049/Funko_Pop_Gamer_Rick_1.png?1639621436",
+  },
+];
